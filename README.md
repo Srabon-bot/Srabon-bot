@@ -44,7 +44,7 @@ Hi! I'm **Shahriar Srabon**, a full-stack developer who builds web apps from UI 
 
 <!--START-->
 - [test-ui](https://github.com/Srabon-bot/test-ui) - no description yet
-- [portfolio](https://github.com/Srabon-bot/portfolio) - My full-stack MERN developer portfolio with a private admin dashboard. Built with Next.js, TypeScript, Tailwind, Express, and MongoDB.
+- [yard-club-client](https://github.com/Srabon-bot/yard-club-client) - Equipment rental marketplace frontend built with Next.js 16 App Router, React 19, and Tailwind CSS 4. Features server-side search, Stripe checkout, role-based dashboards (renter, owner, admin), and Better Auth with JWKS security.
 <!--END-->
 
 ---
