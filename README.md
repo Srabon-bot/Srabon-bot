@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Talk is cheap. Show me the code."*
-> — **Linus Torvalds**
+> *"Software is eating the world."*
+> — **Marc Andreessen**
 <!--QUOTE_END-->
 
 </div>
