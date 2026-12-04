@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Optimism is an occupational hazard of programming; feedback is the treatment."*
-> — **Kent Beck**
+> *"Premature optimization is the root of all evil."*
+> — **Donald Knuth**
 <!--QUOTE_END-->
 
 </div>
