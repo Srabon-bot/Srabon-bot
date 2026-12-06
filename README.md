@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Simplicity is prerequisite for reliability."*
-> — **Edsger W. Dijkstra**
+> *"Optimism is an occupational hazard of programming; feedback is the treatment."*
+> — **Kent Beck**
 <!--QUOTE_END-->
 
 </div>
