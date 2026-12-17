@@ -43,8 +43,8 @@ Hi! I'm **Shahriar Srabon**, a full-stack developer who builds web apps from UI 
 ### 🔭 Currently working on
 
 <!--START-->
-- [Themely](https://github.com/Srabon-bot/Themely) - no description yet
 - [cineplex-doomsday-bot](https://github.com/Srabon-bot/cineplex-doomsday-bot) - Star Cineplex ticket watcher/booker: polls KiChole API, locks 7 seats, captures SSLCommerz gateway, Telegram alerts. Docker image on GHCR.
+- [Themely](https://github.com/Srabon-bot/Themely) - no description yet
 <!--END-->
 
 ---
