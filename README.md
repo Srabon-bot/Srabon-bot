@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Make it work, make it right, make it fast."*
-> — **Kent Beck**
+> *"The Web as I envisaged it, we have not seen it yet. The future is still so much bigger than the past."*
+> — **Tim Berners-Lee**
 <!--QUOTE_END-->
 
 </div>
