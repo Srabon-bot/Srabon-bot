@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Premature optimization is the root of all evil."*
-> — **Donald Knuth**
+> *"Make it work, make it right, make it fast."*
+> — **Kent Beck**
 <!--QUOTE_END-->
 
 </div>
