@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Simplicity is prerequisite for reliability."*
-> — **Edsger W. Dijkstra**
+> *"Premature optimization is the root of all evil."*
+> — **Donald Knuth**
 <!--QUOTE_END-->
 
 </div>
