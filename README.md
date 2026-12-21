@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"The Web as I envisaged it, we have not seen it yet. The future is still so much bigger than the past."*
-> — **Tim Berners-Lee**
+> *"Programs must be written for people to read, and only incidentally for machines to execute."*
+> — **Harold Abelson**
 <!--QUOTE_END-->
 
 </div>
