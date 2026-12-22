@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"All models are wrong, but some are useful."*
-> — **George E. P. Box**
+> *"Software is eating the world."*
+> — **Marc Andreessen**
 <!--QUOTE_END-->
 
 </div>
