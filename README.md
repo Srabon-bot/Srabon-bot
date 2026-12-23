@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Premature optimization is the root of all evil."*
-> — **Donald Knuth**
+> *"Neural nets are not 'just curve fitting'. They are 'just' curve fitting."*
+> — **Andrej Karpathy**
 <!--QUOTE_END-->
 
 </div>
