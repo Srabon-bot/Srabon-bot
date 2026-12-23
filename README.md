@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Make it work, make it right, make it fast."*
-> — **Kent Beck**
+> *"Neural nets are not 'just curve fitting'. They are 'just' curve fitting."*
+> — **Andrej Karpathy**
 <!--QUOTE_END-->
 
 </div>
