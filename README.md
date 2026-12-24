@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Neural nets are not 'just curve fitting'. They are 'just' curve fitting."*
-> — **Andrej Karpathy**
+> *"The Web as I envisaged it, we have not seen it yet. The future is still so much bigger than the past."*
+> — **Tim Berners-Lee**
 <!--QUOTE_END-->
 
 </div>
