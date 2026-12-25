@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"The best way to predict the future is to invent it."*
-> — **Alan Kay**
+> *"All models are wrong, but some are useful."*
+> — **George E. P. Box**
 <!--QUOTE_END-->
 
 </div>
