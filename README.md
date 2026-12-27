@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Artificial intelligence is the new electricity."*
-> — **Andrew Ng**
+> *"Neural nets are not 'just curve fitting'. They are 'just' curve fitting."*
+> — **Andrej Karpathy**
 <!--QUOTE_END-->
 
 </div>
