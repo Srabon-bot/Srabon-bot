@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"The best way to predict the future is to invent it."*
-> — **Alan Kay**
+> *"Make it work, make it right, make it fast."*
+> — **Kent Beck**
 <!--QUOTE_END-->
 
 </div>
