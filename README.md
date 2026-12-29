@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Make it work, make it right, make it fast."*
-> — **Kent Beck**
+> *"All models are wrong, but some are useful."*
+> — **George E. P. Box**
 <!--QUOTE_END-->
 
 </div>
