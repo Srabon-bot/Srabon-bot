@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Talk is cheap. Show me the code."*
-> — **Linus Torvalds**
+> *"Simplicity is prerequisite for reliability."*
+> — **Edsger W. Dijkstra**
 <!--QUOTE_END-->
 
 </div>
