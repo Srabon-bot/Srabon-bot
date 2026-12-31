@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"The Web as I envisaged it, we have not seen it yet. The future is still so much bigger than the past."*
-> — **Tim Berners-Lee**
+> *"All models are wrong, but some are useful."*
+> — **George E. P. Box**
 <!--QUOTE_END-->
 
 </div>
