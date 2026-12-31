@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"The Web as I envisaged it, we have not seen it yet. The future is still so much bigger than the past."*
-> — **Tim Berners-Lee**
+> *"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."*
+> — **Martin Fowler**
 <!--QUOTE_END-->
 
 </div>
