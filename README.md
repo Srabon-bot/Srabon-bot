@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Optimism is an occupational hazard of programming; feedback is the treatment."*
-> — **Kent Beck**
+> *"Software is eating the world."*
+> — **Marc Andreessen**
 <!--QUOTE_END-->
 
 </div>
