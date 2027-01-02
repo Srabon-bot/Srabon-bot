@@ -21,8 +21,8 @@
 <br/>
 
 <!--QUOTE_START-->
-> *"Software is eating the world."*
-> — **Marc Andreessen**
+> *"Simplicity is prerequisite for reliability."*
+> — **Edsger W. Dijkstra**
 <!--QUOTE_END-->
 
 </div>
